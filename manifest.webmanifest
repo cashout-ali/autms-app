@@ -1,0 +1,21 @@
+{
+  "name": "A.U.T.M.S — American University for Technical and Managerial Sciences",
+  "short_name": "A.U.T.M.S",
+  "description": "Verify a certificate, apply for admission and open your course materials.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#0a1b33",
+  "icons": [
+    { "src": "images/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "images/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "images/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Verify a certificate", "url": "./#/verify" },
+    { "name": "Apply for admission", "url": "./#/admissions" },
+    { "name": "Courses", "url": "./#/courses" }
+  ]
+}
