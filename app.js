@@ -1,4 +1,4 @@
-/* A.U.T.M.S student app — certificate verification, admissions, courses.
+/* A.U.T.M.S student app: certificate verification, admissions, courses.
    No build step. Hash routing so it works on any static host. */
 (function () {
   "use strict";
@@ -23,7 +23,7 @@
       name: "JavaScript Development",
       desc: "Build modern, production-ready web applications from the fundamentals up: syntax, the DOM, asynchronous patterns and real project work.",
       refs: [
-        { label: "MDN Web Docs — JavaScript", url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript" },
+        { label: "MDN Web Docs: JavaScript", url: "https://developer.mozilla.org/en-US/docs/Web/JavaScript" },
         { label: "Eloquent JavaScript (free online book)", url: "https://eloquentjavascript.net/" }
       ]
     },
@@ -34,7 +34,7 @@
       desc: "Take a site from blank install to published. Themes, plugins, pages, menus and the day-to-day maintenance a working site needs.",
       refs: [
         { label: "WordPress Documentation", url: "https://wordpress.org/documentation/" },
-        { label: "Learn WordPress — courses and lessons", url: "https://learn.wordpress.org/" }
+        { label: "Learn WordPress: courses and lessons", url: "https://learn.wordpress.org/" }
       ]
     },
     {
@@ -43,8 +43,8 @@
       name: "Personal Training",
       desc: "A structured, professionally supervised programme built around assessment, progressive programming and measurable results.",
       refs: [
-        { label: "CDC — Physical activity basics", url: "https://www.cdc.gov/physical-activity-basics/" },
-        { label: "NHS — Exercise guidelines", url: "https://www.nhs.uk/live-well/exercise/" }
+        { label: "CDC: physical activity basics", url: "https://www.cdc.gov/physical-activity-basics/" },
+        { label: "NHS: exercise guidelines", url: "https://www.nhs.uk/live-well/exercise/" }
       ]
     }
   ];
@@ -161,7 +161,7 @@
       '</dl>' +
       '<div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap">' +
         '<a class="btn btn-primary" href="' + certUrl() + '" target="_blank" rel="noopener">Open the certificate</a>' +
-        '<a class="btn btn-ghost" href="mailto:info@autms.com?subject=' + encodeURIComponent("Certificate enquiry — " + record.number) + '">Contact the Dean\'s Office</a>' +
+        '<a class="btn btn-ghost" href="mailto:info@autms.com?subject=' + encodeURIComponent("Certificate enquiry: " + record.number) + '">Contact the Dean\'s Office</a>' +
       '</div>' +
     '</div>';
   }
@@ -196,7 +196,7 @@
         (saved.length ? '<div class="panel soft" style="margin-top:22px">' +
           '<strong style="display:block;font-size:14px;color:var(--navy);margin-bottom:10px">Applications saved on this device</strong>' +
           '<ul class="list">' + saved.slice().reverse().map(function (a) {
-            return '<li><strong>' + esc(a.ref) + '</strong> · ' + esc(a.name) + '<br><span class="small">' + esc(a.programme) + ' — saved ' + esc(a.at) + '</span></li>';
+            return '<li><strong>' + esc(a.ref) + '</strong> · ' + esc(a.name) + '<br><span class="small">' + esc(a.programme) + ', saved ' + esc(a.at) + '</span></li>';
           }).join("") + '</ul></div>' : '') +
       '</div></section>';
   }
@@ -270,7 +270,7 @@
           '<div><div class="small" style="text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:var(--gold-ink);margin-bottom:5px">Email</div>' +
             '<div class="kv"><a href="mailto:info@autms.com" style="color:var(--navy);font-weight:600;text-decoration:none">info@autms.com</a></div></div>' +
           '<div><div class="small" style="text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:var(--gold-ink);margin-bottom:5px">Registration</div>' +
-            '<div class="kv">Registered in Oregon State, U.S.A — License No. 0451621991</div></div>' +
+            '<div class="kv">Registered in Oregon State, U.S.A. License No. 0451621991</div></div>' +
         '</div>' +
         '<div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap">' +
           '<a class="btn btn-primary" href="mailto:info@autms.com">Email the office</a>' +
@@ -377,7 +377,7 @@
           '<div class="msg ok" style="margin-bottom:14px">Application ' + esc(ref) + ' is ready.</div>' +
           '<p class="small" style="margin:0 0 14px">' +
             (stored ? 'It is saved on this device.' : 'This browser would not let the app save locally.') +
-            ' To reach the admissions office, send it by email — the app has no server, so nothing is transmitted on its own.</p>' +
+            ' To reach the admissions office, send it by email. The app has no server, so nothing is transmitted on its own.</p>' +
           '<a class="btn btn-primary" href="' + mail + '">Send by email</a>' +
           '<p class="small" style="margin:16px 0 0">Email it to <a href="mailto:info@autms.com" style="color:var(--navy);font-weight:600">info@autms.com</a> or call +1 310 438 1621.</p>' +
         '</div>';
